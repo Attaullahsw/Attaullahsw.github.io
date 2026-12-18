@@ -373,6 +373,21 @@ ul, ol { list-style: none; }
   color: var(--accent);
 }
 
+.pub-entry .pub-badge {
+  display: inline-block;
+  margin-left: 0.4rem;
+  padding: 0.1rem 0.5rem;
+  font-size: 0.72rem;
+  font-weight: 600;
+  line-height: 1.5;
+  color: var(--highlight);
+  background: #fef3c7;
+  border: 1px solid #f5d08a;
+  border-radius: 3px;
+  vertical-align: baseline;
+  white-space: nowrap;
+}
+
 .pub-section-label {
   font-size: 0.95rem;
   font-weight: 600;
